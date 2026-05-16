@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <meta name="theme-color" content="#1a1a2e">
+    <meta name="description" content="SkyCast UltraProMax — Beautiful weather app">
+    <title>SkyCast ✨</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- App Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="glass-card">
+
+            <!-- ── HEADER ── -->
+            <div class="app-header">
+                <span class="logo-spin">🌤️</span>
+                <h1>SkyCast UltraProMax</h1>
+            </div>
+
+            <!-- ── SEARCH ── -->
+            <div class="search-box">
+                <i class="fa-solid fa-location-dot si"></i>
+                <input type="text" id="cityInput" placeholder="Search any city…" autocomplete="off" autocorrect="off"
+                    spellcheck="false">
+                <button class="sbtn" onclick="getWeather()" title="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+
+            <!-- ── BUTTONS ── -->
+            <div class="btn-row">
+                <button class="btn-loc" id="locBtn" onclick="getLocation()">
+                    <i class="fa-solid fa-crosshairs"></i>
+                    <span>My Location</span>
+                </button>
+                <button class="btn-unit" onclick="toggleUnit()">
+                    <i class="fa-solid fa-temperature-half"></i>
+                    <span id="unitLabel">Switch to °F</span>
+                </button>
+            </div>
+
+            <!-- ── WEATHER OUTPUT ── -->
+            <div id="weatherResult">
+                <div class="welcome-msg">
+                    <div class="welcome-blob">🌈</div>
+                    <h2>Hey there! 👋</h2>
+                    <p>Search a city or tap <strong>My Location</strong><br>to get the weather ☁️✨</p>
+                </div>
+            </div>
+
+            <!-- ── CLOCK ── -->
+            <div id="dateTime" class="date-time"></div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
